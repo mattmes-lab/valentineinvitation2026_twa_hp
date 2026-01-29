@@ -1,0 +1,101 @@
+body {
+  margin: 0;
+  height: 100vh;
+  background: url("bg.jpeg") no-repeat center center/cover;
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;   
+  font-family: Arial, sans-serif;
+  overflow: hidden;
+}
+
+/* kartunya */
+.container {
+  background: rgba(255,255,255,0.85);
+  padding: 20px;
+  border-radius: 18px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+  z-index: 10;
+  margin-bottom: 40px;
+
+  width: 25%;          /* 1/4nya */
+  max-width: 300px;   
+  min-width: 220px;    
+}
+
+
+h1 {
+  margin-bottom: 25px;
+}
+
+button {
+  padding: 12px 30px;
+  font-size: 18px;
+  margin: 10px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+}
+
+#yesBtn {
+  background: #4CAF50;
+  color: white;
+}
+
+#noBtn {
+  background: #f44336;
+  color: white;
+  position: relative;
+}
+
+#message {
+  margin-top: 25px;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+/* jatuh hati */
+.heart {
+  position: absolute;
+  top: -10px;
+  font-size: 24px;
+  color: pink;
+  animation: fall linear forwards;
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(100vh);
+  }
+}
+
+/* ishhh hpyahhhh */
+@media (max-width: 600px) {
+
+  .container {
+    width: 90%;
+    min-width: unset;
+    max-width: unset;
+    padding: 18px;
+    margin-right: 10px;
+    margin-left: 10px;
+    margin-bottom: 20px;
+  }
+
+  h1 {
+    font-size: 22px;
+  }
+
+  button {
+    font-size: 16px;
+    padding: 10px 20px;
+  }
+
+  #message {
+    font-size: 18px;
+  }
+
+}
+
+
